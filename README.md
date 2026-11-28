@@ -1,42 +1,18 @@
-# 🎂 Birthday Website
+# Birthday Countdown
 
-An interactive birthday celebration website with countdown, animations, and fun mini features!
+A browser-based birthday countdown with an animated celebration, audio, and a personalized greeting.
 
----
+## Features
 
-## ✨ Features
+- Count down to a birthday.
+- Display animated balloons and a celebration message.
 
-### 🔐 Smart Onboarding
-- Enter your name and birthday
-- Personalized experience
+## Technology
 
-### ⏳ Dual Modes
-- **Anticipation Mode** – Live countdown timer (Days, Hours, Minutes, Seconds)
-- **Celebration Mode** – Automatically activates on your birthday
+HTML, CSS, and browser JavaScript.
 
-### 🎉 Interactive Fun
-- 🎈 Pop balloons
-- 🕯️ Light birthday candles
-- 🎁 Open a surprise gift
-- 🎊 Confetti cannon blast
-- 🔮 Crystal ball fortune generator
+## Setup and usage
 
-### 🎵 Music Player
-- Background music (plays after user interaction)
+From the repository root, run `python -m http.server 8000` and open `http://localhost:8000`.
 
-### 🎨 Visual Effects
-- 3D tilt card effect
-- Animated background shapes
-- Smooth transitions & typing animation
-
----
-
-## 🛠 Built With
-- **HTML5** – Structure  
-- **CSS3** – Styling, animations, theming  
-- **Vanilla JavaScript** – Logic, countdown timer, canvas effects  
-
----
-
-## 🌐 Live Demo
-👉 https://birthday-websitey.netlify.app
+Open the landing page and follow the birthday prompts. Audio playback may require a user gesture.
